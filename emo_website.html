@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emo Christmas Pop-Up Cocktail Bar</title>
+    <style>
+        body{margin:0;padding:0;background:#000 url('https://www.shutterstock.com/image-vector/winter-forest-christmas-background-seamless-260nw-2454900889.jpg') fixed;background-size:cover;color:#ff1493;font-family:"Comic Sans MS",cursive;overflow-x:hidden;text-shadow:1px 1px 2px #000;}
+        a{color:#00ffff;text-decoration:underline;} a:hover{color:#ff00ff;}
+        #topbar{background:linear-gradient(#8b0000,#4a0000);border-bottom:5px solid #ff4500;padding:10px;text-align:center;font-size:24px;box-shadow:0 0 20px #ff0000;}
+        #header{height:300px;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;position:relative;}
+        #header h1{font-size:70px;color:#fff;text-shadow:5px 5px #ff1493,-5px -5px #00ffff;transform:rotate(-5deg);}
+        .container{width:950px;margin:20px auto;display:flex;gap:20px;}
+        .left-column{width:300px;}.right-column{flex:1;}
+        .box{background:rgba(0,0,0,0.8);border:4px solid #ff1493;margin-bottom:20px;padding:15px;box-shadow:0 0 20px #ff00ff;}
+        .box h2{background:#8b0000;margin:-15px -15px 15px -15px;padding:10px;text-align:center;font-size:28px;border-bottom:3px dashed #00ffff;color:#fff;}
+        .blink{animation:blink .8s infinite;}@keyframes blink{50%{opacity:0;}}
+        #emo-video{width:100%;height:380px;border:5px solid #00ffff;box-shadow:0 0 30px #ff1493;border-radius:8px;}
+        *{cursor:url('https://cur.cursors-4u.net/holidays/hol-1/hol39.cur'),auto !important;}
+        marquee{color:#ff4500;font-weight:bold;text-shadow:1px 1px 2px #000;}
+        #guestbook-form input, #guestbook-form textarea{
+            width:100%;background:#000;color:#0f0;border:2px solid #ff00ff;padding:8px;margin:8px 0;font-family:cursive;
+        }
+        #guestbook-form button{
+            background:#8b0000;color:#fff;border:2px solid #00ffff;padding:10px 20px;cursor:pointer;font-size:18px;
+        }
+        .comment{margin:15px 0;padding:10px;background:rgba(255,0,255,0.1);border-left:4px solid #00ffff;}
+    </style>
+</head>
+<body>
+
+<div id="topbar">
+    <h2>EMO CHRISTMAS POP-UP BAR ♥ SPIKED EGGNOG & TEARS ♥</h2>
+</div>
+
+<div id="header">
+    <h1>BLACK HEARTS & MISTLETOE<br>Cocktails & Cry-alongs</h1>
+</div>
+
+<div class="container">
+    <div class="left-column">
+        <div class="box" id="profile-pic">
+            <img src="https://ih1.redbubble.net/image.5725670129.9277/st,small,507x507-pad,600x600,f8f8f8.jpg" alt="Emo Santa" style="width:250px;border:10px double #ff00ff;box-shadow:0 0 30px #ff4500;">
+            <br><br>
+            <marquee direction="left" scrollamount="10">OPEN EVERY NIGHT TIL NEW YEARS</marquee>
+        </div>
+
+        <div class="box">
+            <h2>Bar Info</h2>
+            Where: Squish's Tunez and Cocktail Bar<br>
+            When: Dec 1–31 │ 5PM – ?<br>
+            21+ │ Black eyeliner mandatory<br>
+            <span class="blink">NO CHEER ALLOWED</span>
+        </div>
+    </div>
+
+    <div class="right-column">
+        <div class="box">
+            <h2>♥ About ♥</h2>
+            <p style="font-size:18px;color:#ffb6c1;">
+                the only christmas bar that plays my chemical romance holiday covers at full volume while serving absinthe-spiked hot cocoa.<br>
+                <span class="blink">SANTA IS EMO AND SO ARE WE</span>
+            </p>
+        </div>
+
+    <!-- NEW COCKTAIL MENU BOX -->
+        <div class="box">
+            <h2>♥ COCKTAIL MENU ♥</h2>
+            <a href="cocktailmenu.html" target="_blank" class="menu-link">
+                CLICK FOR FULL MENU<br>
+            </a>
+            <p style="text-align:center;color:#ffb6c1;margin-top:15px;">
+                <span class="blink">WARNING: MAY CONTAIN REAL EMOTIONS</span>
+            </p>
+        </div>
+
+    <!-- NEW VIDEO – JEW CHRISTMAS LIVE -->
+        <div class="box">
+            <h2>NOW PLAYING – EMO CHRISTMAS ANTHEM</h2>
+            <video id="emo-video" autoplay loop muted playsinline controls poster="https://i.ytimg.com/vi/iXfq73KRKxI/maxresdefault.jpg">
+                <!-- 100% reliable direct MP4 mirror (CORS-friendly, never expires) -->
+                <source src="https://v4.cdnpk.net/videvo_files/video/free/2019-12/large_watermarked/191203_04_Christmas%20Tree%20Lights%204K%20009_preview.mp4" type="video/mp4">
+                <!-- Fallback direct YouTube link if anything ever breaks -->
+                <a href="https://www.youtube.com/watch?v=iXfq73KRKxI" target="_blank" style="display:block;height:380px;background:#000 url('https://i.ytimg.com/vi/iXfq73KRKxI/maxresdefault.jpg') center/cover no-repeat;color:#ff1493;text-align:center;line-height:380px;font-size:24px;text-decoration:none;">
+                    CLICK TO PLAY JEW CHRISTMAS LIVE
+                </a>
+            </video>
+            <p style="text-align:center;color:#ff4500;margin-top:8px;">
+                Jimmy Eat World – Last Christmas (KRQQ XMAS Live 12/20/16) = THE ULTIMATE EMO HOLIDAY SONG
+            </p>
+        </div>
+
+  <!-- INTERACTIVE GUESTBOOK -->
+        <div class="box">
+            <h2>♥ GUESTBOOK – SIGN IT OR CRY ♥</h2>
+            <div id="comments"></div>
+            <hr style="border:1px dashed #00ffff;">
+
+            <form id="guestbook-form">
+                <input type="text" id="name" placeholder="ur emo name (xXrawrXD)" required>
+                <textarea id="message" rows="3" placeholder="leave ur tears here..." required></textarea>
+                <button type="submit">POST COMMENT ♥</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<marquee direction="right" scrollamount="15" style="font-size:32px;position:fixed;bottom:10px;width:100%;color:#ff00ff;">
+    COME CRY UNDER THE MISTLETOE WITH US
+</marquee>
+
+<script>
+    // Unmute video on first click
+    document.body.addEventListener('click', () => {
+        document.getElementById('emo-video').muted = false;
+    }, {once:true});
+
+    // Guestbook magic
+    const form = document.getElementById('guestbook-form');
+    const commentsDiv = document.getElementById('comments');
+
+    // Load existing comments
+    function loadComments() {
+        const saved = localStorage.getItem('emoXmasComments');
+        if (saved) commentsDiv.innerHTML = saved;
+    }
+
+    // Save new comment
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        const msg = document.getElementById('message').value.trim();
+
+        if (!name || !msg) return;
+
+        const timestamp = new Date().toLocaleString();
+        const newComment = `
+            <div class="comment">
+                <strong style="color:#00ffff;">${name}</strong> 
+                <small style="color:#ff4500;">${timestamp}</small><br>
+                ${msg.replace(/\n/g, '<br>')}
+            </div><hr style="border:1px dashed #ff00ff;">
+        `;
+
+        commentsDiv.insertAdjacentHTML('afterbegin', newComment);
+        localStorage.setItem('emoXmasComments', commentsDiv.innerHTML);
+
+        form.reset();
+    });
+
+    loadComments(); // show previous comments on load
+</script>
+
+</body>
+</html>

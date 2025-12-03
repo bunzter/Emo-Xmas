@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMO CHRISTMAS COCKTAIL MENU + RESERVATIONS</title>
+    <style>
+        body{margin:0;padding:0;background:#000 url('https://media.istockphoto.com/id/1464431507/vector/christmas-background-with-a-grunge-style-snowflake-border.jpg?s=612x612&w=0&k=20&c=FCJhH0Rg_OawPQuCPywLcsXiHpEk0qnDaN4dH-VyDxA=') fixed;background-size:cover;color:#ff1493;font-family:"Comic Sans MS",cursive;overflow-x:hidden;text-shadow:1px 1px 2px #000;}
+        a{color:#00ffff;} a:hover{color:#ff00ff;}
+        #topbar{background:linear-gradient(#8b0000,#000);border-bottom:8px double #ff00ff;padding:15px;text-align:center;font-size:32px;box-shadow:0 0 30px #ff00ff;}
+        #header{height:320px;background:rgba(0,0,0,0.7);display:flex;align-items:center;justify-content:center;}
+        #header h1{font-size:80px;color:#fff;text-shadow:6px 6px #ff1493,-6px -6px #00ffff;transform:rotate(-6deg);}
+        .container{width:980px;margin:30px auto;background:rgba(0,0,0,0.85);border:6px double #ff00ff;padding:30px;box-shadow:0 0 40px #ff1493;}
+        .drink{background:rgba(139,0,0,0.6);border:4px solid #00ffff;margin:25px 0;padding:20px;box-shadow:0 0 25px #ff00ff;transition:0.4s;}
+        .drink:hover{transform:scale(1.03);box-shadow:0 0 50px #00ffff;background:#000;}
+        .drink-number{font-size:50px;color:#ff00ff;float:left;margin-right:20px;text-shadow:3px 3px #000;}
+        .drink-name{font-size:28px;color:#00ffff;text-transform:uppercase;}
+        .ingredients{color:#ffb6c1;font-size:18px;margin-top:10px;}
+        .blink{animation:blink 1s infinite;}@keyframes blink{50%{opacity:0;}}
+        *{cursor:url('https://cur.cursors-4u.net/holidays/hol-1/hol39.cur'),auto !important;}
+        marquee{font-size:36px;color:#ff00ff;text-shadow:3px 3px #000;}
+
+        #reservations-box{background:#000;border:6px double #ff00ff;padding:30px;margin:40px auto;box-shadow:0 0 40px #ff1493;}
+        #reservations-box h2{background:#8b0000;margin:-30px -30px 20px -30px;padding:15px;text-align:center;font-size:36px;border-bottom:4px dashed #00ffff;}
+        input,select,textarea{width:100%;background:#000;color:#0f0;border:3px solid #ff00ff;padding:12px;margin:10px 0;font-family:cursive;font-size:18px;box-sizing:border-box;}
+        button{background:#8b0000;color:#fff;border:4px solid #00ffff;padding:15px 30px;font-size:24px;cursor:pointer;width:100%;transition:0.3s;}
+        button:hover{background:#ff00ff;color:#000;}
+        #counter-box{margin:40px auto;text-align:center;background:#000;border:6px double #00ffff;padding:20px;font-size:40px;color:#ff00ff;box-shadow:0 0 40px #ff1493;}
+        #visitor-count{font-size:80px;color:#00ffff;text-shadow:0 0 20px #ff00ff;}
+    </style>
+</head>
+<body>
+
+<div id="topbar">
+    <h2>EMO CHRISTMAS POP-UP BAR – MENU + RESERVATIONS</h2>
+</div>
+
+<div id="header">
+    <h1>DRINKS THAT HURT<br>SO GOOD</h1>
+</div>
+
+<div class="container">
+<div class="drink">
+        <div class="drink-number">1</div>
+        <div class="drink-name">All I Want for Christmas is For You...To Text Me Back</div>
+        <div class="ingredients">Rum + Curaçao + Pineapple + Orange + Coconut + Served with your ex’s unwashed, oversized sweatshirt. You know the one.</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">2</div>
+        <div class="drink-name">Noele Without the E</div>
+        <div class="ingredients">Just Straight Malört: No joy. No mercy. Yippey-Ki-Yay MF.</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">3</div>
+        <div class="drink-name">What's it like to be a Ghost (of Christmas Past)</div>
+        <div class="ingredients">Tequila + Cacacha + Pineapple + Lime + Loads and Loads of Regret.</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">4</div>
+        <div class="drink-name">Sugarplums, We're Going Down</div>
+        <div class="ingredients">Rum + Lemon + Fig Simple Syrup and a Loaded Shotgun.</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">5</div>
+        <div class="drink-name">A Little Less 16 Candles, A Little More Touch Me after You've Put Gloves on (It’s freezing outside)</div>
+        <div class="ingredients">Cinnamin Whiskey + Hot cocoa + Served Hot like your Temper. </div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">6</div>
+        <div class="drink-name">Merry Christmas, Kiss my Ass</div>
+        <div class="ingredients">Gin + Cranberry + Simple Syrup + Club Soda + Middle Finger Garnish</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">7</div>
+        <div class="drink-name">I Slept with Santa (Just to Feel Something)</div>
+        <div class="ingredients">Absinthe + Cranberry Red Bull + Glitter + Daddy Issues</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">8</div>
+        <div class="drink-name">I Don't Care (If Santa Cares, He Can Come Fight Me)</div>
+        <div class="ingredients">Whiskey + Candy Cane Syrup + Ginger Beer.  Gasoline floater</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">9</div>
+        <div class="drink-name">You Know What They Do to Guys Like Us in North Pole Prison</div>
+        <div class="ingredients">Whiskey + Lemon + Simple Syrup + Prison Hooch + Served with a Candy Cane Shank</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">10</div>
+        <div class="drink-name">It’s the Most Wonderful Time...to Have a Breakdown</div>
+        <div class="ingredients">Heavy Cream + Vodka + Kahlua + Sugar + Served with a Dusting of Zoloft!</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">11</div>
+        <div class="drink-name">Our Lawyer Made Us Change the Name So We Wouldn't Get Sued<br>(Originally “Die This Christmas”)</div>
+        <div class="ingredients">Corpse Reviver #2 with Malört instead of absinthe, Garnished with Cease & Desist Letter</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">12</div>
+        <div class="drink-name">Welcome To the Christmas Parade (We're All Marching Straight to Hell in Ugly Sweaters)</div>
+        <div class="ingredients">Black Strap Rum + Passionfruit + Lime + Cranberry Syrup + 417 regrets<br>You must scream “CARRY ON” before sipping or you’re kicked out of the bar</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">13</div>
+        <div class="drink-name">Hey There Delilah, Your Credit Card Statement is Overdue</div>
+        <div class="ingredients">Gin + Elderflower + Club Soda + Cheap Champagne + and a lifetime of debt.<br> Garnished with tiny past-due notice. Collateral is required before drink is served.</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">14</div>
+        <div class="drink-name">Check Yes Juliet (But I Ghosted You on Christmas Eve)</div>
+        <div class="ingredients">Vodka + Blue Curaçao + Red Bull + Pop Rocks<br>Served in a glass that says “new phone, who dis”</div>
+    </div>
+
+    <div class="drink">
+        <div class="drink-number">15</div>
+        <div class="drink-name">Death of a Christmas Party</div>
+        <div class="ingredients">Everything left at last call, blended, set on fire, served in a hollowed-out Bible that says “Happy Birthday Jesus”</div>
+    </div>
+
+    <!-- WORKING RESERVATIONS -->
+    <div id="reservations-box">
+        <h2>RESERVE YOUR BREAKDOWN SPOT</h2>
+        <p style="text-align:center;font-size:24px;color:#ffb6c1;">
+            December 2025 ONLY • 5PM – Don't Be a Pussy<br>
+            <span class="blink">CANCELS GET JUDGED HARSHLY</span>
+        </p>
+
+        <form action="https://formspree.io/f/mpwvrbww" method="POST"> <!-- SWAP YOUR_HASH_HERE with real one -->
+            <input type="text" name="name" placeholder="ur scene name / real name" required>
+            <input type="email" name="_replyto" placeholder="email (confirmation goes here)" required>
+            <input type="tel" name="phone" placeholder="phone (for emergency screaming)">
+
+            <select name="date" required>
+                <option value="" disabled selected>pick date – Dec 2025 only</option>
+                <script>
+                    for(let d=1;d<=31;d++){
+                        const date = `2025-12-${d.toString().padStart(2,'0')}`;
+                        document.write(`<option value="${date}">December ${d}, 2025</option>`);
+                    }
+                </script>
+            </select>
+
+            <select name="time" required>
+                <option value="" disabled selected>arrival vibe</option>
+                <option>5:00 PM – I'M Already Buzzed, Lets Keep it Goin'</option>
+                <option>6:00 PM – Lets not Waste the Fact That I Put Pants on Today</option>
+                <option>7:00 PM – I Hate Myself O'Clock</option>
+                <option>8:00 PM – Peak Crying Hours</option>
+                <option>9:00 PM – Last Call for Feelings</option>
+                <option>10:00 PM+ –Don't Be a Pussy Hours Begin</option>
+            </select>
+
+            <input type="number" name="party" min="1" max="12" placeholder="party size (max 12)" required>
+
+            <textarea name="special" rows="4" placeholder="requests / trauma / dedications / threats to Santa"></textarea>
+
+            <input type="hidden" name="_subject" value="EMO XMAS RESERVATION – LOCK IT IN">
+            <input type="hidden" name="_next" value="https://i.imgur.com/8QZ6QjI.gif"> <!-- fun gif redirect after submit -->
+
+            <button type="submit">SECURE MY MISERY</button>
+        </form>
+    </div>
+</div>
+
+<div id="counter-box">
+    YOU ARE VISITOR NUMBER<br>
+    <span id="visitor-count">000000</span>
+</div>
+
+<marquee direction="left" scrollamount="20">
+    DEC 2025 ONLY • 5PM – DON'T BE A PUSSY • RESERVE NOW OR FOREVER HOLD YOUR PEACE (AND TEARS)
+</marquee>
+
+<script>
+    // Counter
+    const c = document.getElementById('visitor-count');
+    let v = localStorage.getItem('emoMenuVisits') || 1336;
+    v = parseInt(v) + 1;
+    localStorage.setItem('emoMenuVisits', v);
+    c.textContent = v.toString().padStart(6, '0');
+</script>
+
+        <div class="box">
+            <h2>♥ Return Home ♥</h2>
+            <a href="emo_website.html" target="_blank" class="Home-link">
+                Back to Main Page<br>
+            </a>
+
+</body>
+</html>
